@@ -25,7 +25,7 @@ export default function Home() {
         </div>
 
         <div className="hero-right">
-          <video autoPlay muted loop>
+          <video autoPlay muted loop playsInline>
             <source src={dusk} type="video/mp4" />
           </video>
         </div>
